@@ -13,6 +13,7 @@ Welcome to the edurange.github.io wiki!
 
 The annotated bibliography provides background and reference material
 
+* Infosec Course [[Intro Reading List|intro-papers]] (A set of research papers useful for an introductory security course)
 * Security-related SIGCSE papers from 2000 to 2015 [[SIGCSE Security Papers|sigcse-papers]]
 * LangSec papers [[LangSec Background|langsec-papers]]
 * pointer to Thinkst's CC: http://cc.thinkst.com/
